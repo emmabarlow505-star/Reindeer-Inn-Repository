@@ -1,12 +1,261 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Reindeer Inn</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Reindeer Inn</title>
+
+<style>
+:root {
+  --burgundy: #641f32;
+  --dark-burgundy: #401321;
+  --green: #203d32;
+  --wood: #30231e;
+  --cream: #eee7dc;
+  --muted: #c6b8ad;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: #211c19;
+  color: var(--cream);
+  font-family: Georgia, serif;
+}
+
+header {
+  background: var(--dark-burgundy);
+  padding: 28px 15px;
+  text-align: center;
+  border-bottom: 4px solid var(--burgundy);
+}
+
+.logo {
+  font-size: clamp(27px, 6vw, 48px);
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.tagline {
+  color: var(--muted);
+  font-style: italic;
+  margin-top: 8px;
+}
+
+nav {
+  background: var(--wood);
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px 24px;
+  padding: 18px 10px;
+}
+
+nav a {
+  color: var(--cream);
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover { color: #d58b9d; }
+
+.hero {
+  min-height: 430px;
+  padding: 75px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background:
+    linear-gradient(#241512b8, #241512d9),
+    radial-gradient(ellipse at center, #74402e, #211713 75%);
+}
+
+.hero h1 {
+  font-size: clamp(38px, 8vw, 65px);
+  margin: 0 0 18px;
+  max-width: 800px;
+}
+
+.hero p {
+  font-size: 19px;
+  line-height: 1.7;
+  max-width: 600px;
+  color: var(--muted);
+}
+
+.button {
+  display: inline-block;
+  background: var(--burgundy);
+  color: white;
+  text-decoration: none;
+  padding: 14px 25px;
+  border-radius: 4px;
+  margin: 12px 6px;
+}
+
+.button:hover { background: #87354b; }
+
+section {
+  padding: 65px 20px;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 34px;
+  margin: 0 0 12px;
+}
+
+.intro {
+  color: var(--muted);
+  line-height: 1.7;
+  max-width: 650px;
+  margin: 0 auto 32px;
+}
+
+.welcome { background: var(--green); }
+.events { background: #29211e; }
+.performers { background: var(--dark-burgundy); }
+.drinks { background: var(--green); }
+.voting { background: #30231e; }
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 35px auto 0;
+}
+
+.card {
+  background: #3a2c26;
+  padding: 28px 22px;
+  border-radius: 5px;
+  border-bottom: 4px solid var(--burgundy);
+}
+
+.card h3 { font-size: 22px; }
+.card p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.icon {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+footer {
+  background: #160f0d;
+  text-align: center;
+  padding: 35px 20px;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+footer strong { color: var(--cream); }
+
+@media(max-width: 500px) {
+  nav { gap: 12px; }
+  nav a { font-size: 13px; }
+  section { padding: 48px 16px; }
+}
+</style>
 </head>
+
 <body>
+
+<header>
+  <div class="logo">🦌 THE REINDEER INN</div>
+  <div class="tagline">Good Times • Great Company • Your Local</div>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About Us</a>
+  <a href="#events">What's On</a>
+  <a href="#performers">Performers</a>
+  <a href="#voting">Voting</a>
+  <a href="#drinks">Drinks Offers</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero" id="home">
   <h1>Welcome to The Reindeer Inn</h1>
-  <p>Your local pub for great entertainment, events and good times.</p>
+  <p>Your local place for great entertainment, friendly faces, good drinks and unforgettable nights.</p>
+  <a class="button" href="#events">See What's On</a>
+  <a class="button" href="#about">Discover Our Pub</a>
+</div>
+
+<section class="welcome" id="about">
+  <h2>A Proper Local Pub</h2>
+  <p class="intro">
+    Whether you're joining us for a quiet drink, a night of entertainment or a get-together with friends, there's always a warm welcome waiting at The Reindeer Inn.
+  </p>
+</section>
+
+<section class="events" id="events">
+  <h2>What's On</h2>
+  <p class="intro">
+    From live entertainment to karaoke and special events, there's always something happening at The Reindeer Inn.
+  </p>
+
+  <div class="cards">
+    <div class="card">
+      <div class="icon">🎤</div>
+      <h3>Live Entertainment</h3>
+      <p>Discover our upcoming singers, tribute acts and performers.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🎶</div>
+      <h3>Disco & Karaoke</h3>
+      <p>Grab the microphone and join us for a great night.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🎉</div>
+      <h3>Special Events</h3>
+      <p>Keep an eye out for our special nights and pub events.</p>
+    </div>
+  </div>
+</section>
+
+<section class="performers" id="performers">
+  <h2>Meet Our Performers</h2>
+  <p class="intro">
+    Get to know the fantastic entertainers who bring our pub to life. Performer profiles and event line-ups will appear here.
+  </p>
+  <a class="button" href="#contact">Find Out More</a>
+</section>
+
+<section class="voting" id="voting">
+  <h2>Have Your Say!</h2>
+  <p class="intro">
+    Enjoyed a performance? You'll be able to vote for your favourites at our special events. Voting will be available to registered customers visiting the pub.
+  </p>
+  <a class="button" href="#contact">Voting Coming Soon</a>
+</section>
+
+<section class="drinks" id="drinks">
+  <h2>Drinks & Offers</h2>
+  <p class="intro">
+    Keep up to date with our latest drinks promotions and special offers. Check back regularly to see what's available.
+  </p>
+</section>
+
+<footer id="contact">
+  <strong>THE REINDEER INN</strong>
+  <br>
+  Your local pub, where good times happen.
+  <p>For event enquiries and further information, please contact us.</p>
+  <small>© 2026 The Reindeer Inn</small>
+</footer>
+
 </body>
 </html>
